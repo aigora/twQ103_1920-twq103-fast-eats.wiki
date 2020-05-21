@@ -35,5 +35,7 @@ Como en nuestro caso hemos utilizado ficheros, explicaremos un poco estos, la ut
 Y por último opción, que tiene el id del restaurante, el id del menú, el id de la opción y el precio de la opción, y su nombre. Todo lo del id es para poder saber que 'cosa' nos va a salir cuando elija el usuario esa 'cosa', eso es la estructura.
 
 A continuación, haremos una breve guía de utilización de nuestro programa, un tutorial para explicar al usuario como utilizar este programa, mostrando lo que aparece por consola paso a paso: 
-1. El programa (la aplicación) te da la bienvenida y te pedirá introducir su nombre, a continuación su número de telefono, y después la dirección de su domicilio.
+1. El programa (la aplicación) te da la bienvenida y te pedirá introducir su nombre, a continuación su número de teléfono, y después la dirección de su domicilio.
+![](https://github.com/aigora/twQ103_1920-twq103-fast-eats/blob/master/1.jpg)
+2. 
  
