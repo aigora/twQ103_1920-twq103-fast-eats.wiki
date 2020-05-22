@@ -69,7 +69,7 @@ Pero, en el caso de elegir la opción de un menú (que incluiría complemento y 
 Aquí ya habríamos terminado de realizar nuestro pedido en el Burguer king, el menu king ahorro, grande, con coca-cola y patatas.
 
 Y como ya no queremos pedir nada más...
-![](
+![](https://github.com/aigora/twQ103_1920-twq103-fast-eats/blob/master/images/4.jpg)
 
 Todo este ejemplo me he basado en el ejemplo de comida rápida del Burguer king, en el caso de comida italiana, el Tagliatelle, puede elegir un plato de pasto entonces en ese caso los complementos que le darán a elegir serán el tipo de pasta (tallarines, spaguetti etc.), y el tipo de salsa (carbonara etc.). Y así con cada uno de nuestros restaurantes y de las diferentes opciones a elegir, algunas de las opciones tendrán complementos como los mencionados anteriormente y otros no.
 Estos son ejemplos paro que puedan ver cómo funcionaría nuestro programa, esperamos que con esta explicación logren entender su programación, su funcionamiento y su utilización/objetivos.
