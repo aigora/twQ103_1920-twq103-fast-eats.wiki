@@ -57,8 +57,9 @@ Y por último opción, que tiene el id del restaurante, el id del menú, el id d
 
 A continuación, haremos una breve **guía de utilización de nuestro programa**, un tutorial para explicar al usuario como utilizar este programa, mostrando lo que aparece por consola paso a paso: 
 1. El programa (la aplicación) te da la bienvenida y te pedirá introducir su nombre, a continuación su número de teléfono, y después la dirección de su domicilio.
-![](https://github.com/aigora/twQ103_1920-twq103-fast-eats/blob/master/1.jpg)
+![](https://github.com/aigora/twQ103_1920-twq103-fast-eats/blob/master/images/1.jpg)
 2. Seguidamente le pedirá que indique la forma en la que va a realizar el pago (1.efectivo, 2.tarjeta)
+
 3. Ya entraríamos en el menú en el cual inicialmente nos aparece el tipo de comida que queremos pedir (el programa nos dirá "nombre que hayas introducido en el paso anterior" cual es la opción mas apetecible para hoy (1.rápida,2.italiana,3.china y también nos daría la opción de 0.salir y guardar pedido que en este caso nos serviría para salir sin realizar ningún pedido y ahí terminaría el programa)
 4. En el caso de seleccionar una de las opciones de uno de nuestros tipos de restaurantes,nos aparecerá otro menú con la variedad de restaurantes que podemos elegir,(en el caso de comida rápida: Burguer king, Mc'donadls..., en el caso de italiana: Tagliatelle...) elegirías al restaurante del cual quisieras pedir comida.
 5. Entonces seguidamente nos aparecería lo que podría pedir de ese determinado restaurante elegido,puede haber platos sueltos en los que viene seguidamente su precio porque dentro de ellos no hay ninguna opción más (no tienen complementos...)entonces en ese caso le dirá "su pedido esta realizado, muchas gracias. Desea algo más? y le volverá a mostrar el menú del restaurante elegido por si quisiera pedir alguna cosa más, en el caso de que no lo desee, darás a la opción 0 para que regrese al menú de inicio en el que le dará la opción de salir y guardar su pedido, ESTA SERÁ LA MANERA DE SALIR DE LA APLICACIÓN Y QUE SE GUARDE EL PEDIDO REALIZADO SIEMPRE.
